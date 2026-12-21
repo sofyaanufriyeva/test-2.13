@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приложение заметок</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+                <span class="header__logo-name">Заметки</span>
+                <span class="header__count">Всего: 6</span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="notes">
+            <div class="container">
+                <div class="notes__wrapper">
+                    <div class="notes__new-note">
+                        <span class="notes__new-name">Новая заметка</span>
+                        <label class="notes__new-text" for="new-text">Текст заметки</label>
+                        <textarea name="new-text" id="new-text" class="notes__new-textarea" placeholder="Что нужно записать?"></textarea>
+                        <p class="notes__new-error-text">Введите текст заметки: поле не может быть пустым</p>
+                        <button class="notes__new-btn" type="button">Добавить</button>
+                    </div>
+                    <div class="notes__cards">
+                        <h1 class="notes__cards-title">Мои заметки</h1>
+                        <div class="notes__cards-wrapper">
+                            
+                        </div>
+                        <div class="notes__empty">
+                            <svg class="notes__empty-icon" width="56" height="56">
+                                <use href="./file.svg#file-icon"></use>
+                            </svg>
+                            <h2 class="notes__empty-title">Заметок пока нет</h2>
+                            <p class="notes__empty-text">Напишите текст в поле слева и нажмите «Добавить». Заметка сохранится и останется после обновления страницы.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./index.js"></script>
+</body>
+</html>
